@@ -180,3 +180,29 @@ their ideology would more be "work hard".
 Like objectives,
 ideologies vary so much across individuals because the permutation and subset of all stories and experience across individuals across time is just... astronomical.
 And no wonder they clash.
+
+
+## Arguments and Choosing Wisely
+
+Arguments arise when a problem space require decision that would branch off into different irreversible subspaces.
+
+If the argument is about which execution can achieve better results,
+then, the argument can stay very productive and polite:
+just quantitatively and rigorously analyze the execution approaches,
+look at historical and similar case studies if available,
+and decide on the best outcome.
+
+If the argument is about which objectives are worthy to pursue,
+then that argument can burn like paper factory instantly,
+because objectives can conflict so much,
+and since objectives are direct extension of one's ideology and values,
+arguing on objectives can quickly be seen to attack on one's ideology and values,
+which means attack on one's self and that get personal fast.
+
+So, when choosing work teammates, friends, romantic partners, or whatever relationship you have a choice in,
+ensure they have sound reasoning and thinking skills so that result-only arguments can be dealt with productively,
+and ensure they have similar personal or professional backgrounds and depth as you so that,
+from the thoery that evolution of one's experience form the ideology they have today,
+similar experience bring similar ideology,
+so if you are similar,
+you can avoid much ideological crashes.
