@@ -206,3 +206,17 @@ from the thoery that evolution of one's experience form the ideology they have t
 similar experience bring similar ideology,
 so if you are similar,
 you can avoid much ideological crashes.
+
+
+## Cupertino ASB
+
+I spent 2 years of high school in Cupertino ASB, the student government.
+Oh boy is student government not an embodiment of the mayhem of the greater society is in as a whole.
+
+For topics on how to host a successful event and what cool stuff should prioritize,
+that's easy to talk about, because it's about the result.
+For topics such as "should we change our school mascot because it's embodiment of a colonial past" (is it?),
+oh boy,
+an otherwise sleepy and ineffective student government would all of a sudden get so much energy, time, and effort to fiercely debate it,
+because that escalate to everyone's political ideology.
+Imagine all the effort arguing on useless ideology used to achieve objectively good outcomes.
