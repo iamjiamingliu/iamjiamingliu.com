@@ -138,3 +138,45 @@ And depth of their knowledge about execution and the greater world we live in,
 but we already talked about results and execution a bit.
 
 ## Ideology
+
+This is the most abstract component of the problem space trilogy.
+From CNN and Fox News,
+we can simply define ideology as "left vs. right".
+But that's just about politics.
+Within politics, no one is perfectly left or right.
+Outside of politics,
+for the problem space of, say, "what should be the objectives of one's life",
+now you can't just say "left vs. right".
+You now have multiple dimensions of ideology like "pessimists vs. optimists", "enjoyers vs. work harders", etc.
+
+And from different ideologies one is,
+they would emphasize different objectives for the same problem statement,
+and execute differently to achieve different results.
+
+Where does one's ideology come from?
+
+Evolution.
+
+Here, I'm not talking about the grand biological chordates to mammals evolution.
+I'm talking about evolution of an individual since they were born to they are today,
+based on stories they saw and heard, or stuff they experienced directly themselves.
+Each story or experience would reshape their ideology to varying extent and accumulate to one's ideology today.
+Evolution seems to be able to explain a lot of things from a grand humanity level and from individual and organizational perspectives.
+
+Say, December 6th 2026. There was news of a brutal attack on an Asian American in New York.
+From this story,
+my ideology, as an Asian American, is pushed to "we should be hard on crime" because now I'm worried about my safety in New York.
+But then, back in the days when I first read _Just Mercy_ by Bryan Stevenson,
+I all of a sudden when criminal justice and indivisual rights matter so much.
+Ideology get shaped by things we hear and experience, like stones and sand get carved from water.
+
+Say, someone grew up in a happy childhood. Then their ideology life might be to have a loving family too and be optimist and happy face all day.
+Vice versa if someone got abused as a kid, experienced parents' divorce, or just, whatever misery unfortunately inflicted,
+that would shape their ideology to be different.
+If someone's family has been well off for a while, their ideology on life is to "have a lot of fun".
+But if memories of poverty and bootstraping through hard work persis in the family in recent generations,
+their ideology would more be "work hard".
+
+Like objectives,
+ideologies vary so much across individuals because the permutation and subset of all stories and experience across individuals across time is just... astronomical.
+And no wonder they clash.
