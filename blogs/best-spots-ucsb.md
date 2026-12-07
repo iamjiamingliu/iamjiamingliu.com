@@ -2,7 +2,7 @@
 title: Best Spots Near UCSB
 description: To walk to, bus to, and drive to
 tags: []
-category: Thinking
+category: Life
 created_at: 2026-12-06 21:57:57
 updated_at: 2026-12-06 21:57:57
 ---
@@ -76,5 +76,26 @@ Olivia Newton-John from Grease was here.
 It's a beautiful place.
 After I graduate, I will try to bring my friends back and re-run these places that carried so much memories of ours.
 I will bring my family here too, then they can hear me rant and rant about all the funny details of "son back in my days".
+
+
+## Drivable
+
+[TODO]
+
+Of course you can drive to downtown SB.
+But, there's so many good spots that's not directly connected by bus,
+but so awesome to go!
+Especially some niche places on top of well known Google map spots.
+
+1. Solvang
+2. Ventura and Oxnard
+3. Carpinteria
+4. Lizards Mouth Rock
+5. Haskell's Beach
+6. More Mesa
+7. South Coast Railroad Museum, and more importantly, Lake Los Carneros Park that the musuem is a part of
+8. UCLA
+9. Seven Falls
+10. Ojai, and the view driving there
 
 ## Appendix: Food Places for Chinese People
