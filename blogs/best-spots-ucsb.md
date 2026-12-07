@@ -14,3 +14,67 @@ Yeah I'm lame, I don't party or drink alcohol, so, that's how my time got spent.
 Whether you want a solo moment or good time with friends, these are good spots to hit near UCSB.
 Sure, Google and ChatGPT offer good list too,
 but I arrogantly think my list is beter because 1. Google and ChatGPT don't know a lot of nuiances besides reviews online 2. Some spots are not well known online
+
+## Walkable
+
+1. The connected costal points around the main campus, from Goleta Beach Park (definitely the Pier), to Campus Point Beach, to the lagoon trail. Perfect scenery.
+2. Isla Vista with various food spots. Ok, go Google search this one, their list is way more thorough than what I can list
+3. The trial near West Campus Community Center. Coordinate 34°25'03.1"N 119°52'24.7"W. See [this link](https://www.google.com/maps/place/34%C2%B025'03.1%22N+119%C2%B052'24.7%22W/@34.4175797,-119.873625,7a,75y,115.55h,90t/data=!3m8!1e1!3m6!1sCIHM0ogKEICAgIDJ9_KF8QE!2e10!3e11!6shttps:%2F%2Flh3.googleusercontent.com%2Fgpms-cs-s%2FAM4Q-U9W7egaDQyyrDZgZEXWhySyjSZs_Pv4gbH98JbZDZb647KI8n9TqCBn4BftEXpg4K7xHKDRbECeq1oOmY5FgzM2C34jFrwNTVtepKzlg4s9nM6x9EIwpOdPrXRNHIMXHjKZgQ9EJQ%3Dw900-h600-k-no-pi0-ya79.80957764501953-ro0-fo100!7i5760!8i2880!4m4!3m3!8m2!3d34.417538!4d-119.87352?entry=ttu&g_ep=EgoyMDI2MTIwMi4wIKXMDSoASAFQAw%3D%3D).
+Whereas previous spots are well named on Google Map, this trail doesn't even seem to have a name on the map? But it's absolutely gorgeous. Its mix of wetland gives me a level of peace and happiness that's completely different from walking along the well-known beaches. Go check it out!
+
+## Bus-able
+
+1. The shopping complex containing Target and Costco and many more stuff.
+2. Downtown Santa Barbara. This is THE spot. 24X bus is 10 minutes longer overhead than driving.
+
+Let's zoom into Downtown SB. My favorite path would be, in this order from north west to the south east pier:
+
+1. The Court House, and definitely climb to the top tower and tour inside it (take the staircase)! I know a few people who never knew about the inside and the top tower for the entire time they are at UCSB. Towers close before 5pm I think. My happiest memories here is seeing couples getting married and even more couples taking wedding pictures at the courthouse lawn. Because that's a lot of second-hand romance I'm getting LOL. But uhm, if you come here on a week day, you will see the courts in session with LED displays outside showing all the divorce, children custody, and domestic abuse cases... Yikes. People get married and fight here.
+2. Santa Barbara Museum of Art. Bring student ID for discounted ticket. And on some days it's free.
+3. The Granada Theater: Check UCSB Arts & Lectures for tickets. Definitely goated. Sometimes their ticket website would go down, and you should call to get your tickets that would otherwise be too popular and sold out on their website instantly.
+4. Walk down the state street, and there's so many shops to look around
+5. Paseo Nuevo. If I'm driving, I would first park near the Court House, then drive to park at Paseo Nuevo. It's 75 minutes free per parking structure, so by jumping around, you get free parking.
+6. Then drive to park or walk all the way down to Sterns Wharf and the beach around it
+7. If you have a full day, check out Santa Barbara zoo. For me, seeing a bunch of monkeys is very refreshing amidst the business of school life. Ticket kinda expensive though.
+
+The key here is, if you are driving, park near the court-house, then Paseo Nuevo, then the pier.
+So many boys trips of mine happened this way haha.
+
+There's a billion restaurants and shops. My must-go shops are:
+
+1. URBAN Flea Market
+2. Antique Valley
+3. Marshalls
+
+And food spots? Oh boy. For your record, I don't know how to cook, and I hate dining commons.
+So, I'd consider myself an expert on these places, ordered by North West to South East visit path above:
+
+1. Benchmark Eatery: American. The burger is good. I larped to my best friend about how to become the next Microsoft CEO here. Well, that's not working out.
+2. The Andersen's Danish Barker and Restaurant: Danish, duh. I like the VIKING PLATTER and SMOKED SCOTTISH SALMON. This is where my friend and I celebrated making it to the school ICPC (coding competition) team.
+3. California Pasta & Sandwiches: Pasta duh. I LOVE the Spicy Santa Barbara pasta. Always get that there.
+4. McConnell's Fine Ice Creams. Just like the name, it's so fine. Apparently it's famous outside of Santa Barbara? I always need a big bowl of cookies and cream, caramel, strawberry, and whatever is on the menu (it changes). Shared with friend, so that it's cheaper than buying 2 smaller indivisual cups LOL.
+5. Blenders
+6. By the way, be sure to walk a lot after eating. That's what ChatGPT told me to avoid becoming fat and it genuinely has been working
+7. There was a place called Tondi's Gelato, now Sweetaly Gelato, that was goated. Well you know, my crush loved it... Ahem. Yeah never had a chance to make it far enough and take her here bruh. But it's a good spot
+8. Apna Indian Kitchen. Indian duh. Get the mango lassi, Gobi Manchurian (roasted cauliflower), and butter chicken. Oh btw, one time I came here with 2 friends, they both spilled mango lassi onto their pants 2 minutes apart. That was funny. Another time I got the extra spicy curry and almost passed out, until the waitress gave me a yogurt for me for free to not die of spice and sue the restaurant.
+9. Joe's Cafe: American. BBQ Baby Back Rips is my favorite. Get the full slap, share it with homie, and it's cheaper
+10. There's another McConnell's ice cream near the pier, same stuff same price, same awesomenesse
+11. Jeannine's Restaurant & Bakery. Got it once. It was beautiful. Felt very Barbie for some reason.
+12. Convivo: Italian. Holy the first time I got it, I was like, this is heaven, priced for just $30. I got the Octopus. My friends got the baby ribs and half chicken. All were great. And, I remember my friend was geeking over an Indian girl traveling (Convivial is a hotel) and eating there. And course, like most coward chuds, he ended up doing nothing.
+
+Oh my, I... perhaps ate out a bit too much.
+That's a lot of places, for just within SB alone.
+I started UCSB feeling resented, resented from the fact that I worked so hard and achieved so much in high school,
+but I didn't get into the dream UC Berkeley or UCLA school with high rankings that every Asian mom wants you to get in or you are a failure.
+So, I disliked UCSB because it symbolized my failure.
+But in hindsight... well, I don't like classes, especially GEs. But besides those, UCSB, especially downtown SB, is genuinely a great place.
+I mean, rich people retire here.
+Michael Jackson's Wonderland was here.
+Katy Perry and Justin Trudeau were here.
+Megan and Harry (I think?) were here.
+Olivia Newton-John from Grease was here.
+It's a beautiful place.
+After I graduate, I will try to bring my friends back and re-run these places that carried so much memories of ours.
+I will bring my family here too, then they can hear me rant and rant about all the funny details of "son back in my days".
+
+## Appendix: Food Places for Chinese People
