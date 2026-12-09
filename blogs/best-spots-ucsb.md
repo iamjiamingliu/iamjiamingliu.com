@@ -51,9 +51,9 @@ Let's zoom into Downtown SB. My favorite path would be, in this order, from the 
 5. [Paseo Nuevo](https://www.google.com/maps/search/?api=1&query=Paseo%20Nuevo%20Santa%20Barbara%20CA). If I'm driving, I'll first park near the courthouse, then drive to park at Paseo Nuevo. You get 75 minutes free per parking structure, so by jumping around, you get free parking.
 6. Then drive or walk all the way down to [Stearns Wharf](https://www.google.com/maps/search/?api=1&query=Stearns%20Wharf%20Santa%20Barbara%20CA) and the beach around it.
 
-    ![Looking along the wooden deck of Stearns Wharf under a glowing orange sky](/static/img/blog/best-spots-ucsb/stearns-wharf.webp)
+    ![Sunlight across the wooden deck of Stearns Wharf, with blue water on both sides](/static/img/blog/best-spots-ucsb/stearns-wharf.webp)
     <br>
-    <small class="photo-credit text-body-tertiary">*Photo by [Damian Gadal](https://commons.wikimedia.org/wiki/File:On_Deck_%282577032674%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Optimized for the web.*</small>
+    <small class="photo-credit text-body-tertiary">*Photo by [Jllm06](https://commons.wikimedia.org/wiki/File:Stearns_Wharf_entry_view.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Resized for the web.*</small>
 
 7. If you have a full day, check out the [Santa Barbara Zoo](https://www.google.com/maps/search/?api=1&query=Santa%20Barbara%20Zoo). For me, seeing a bunch of monkeys is very refreshing amid the busyness of school life. Tickets are kinda expensive, though.
 
