@@ -5,6 +5,7 @@ tags: []
 category: Thinking
 created_at: 2026-12-06 21:57:57
 updated_at: 2026-12-06 21:57:57
+excludes_from_index: True
 ---
 
 
