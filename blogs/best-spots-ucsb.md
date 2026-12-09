@@ -103,23 +103,33 @@ otherwise public transportation doesn't connect to these places at all or at gre
 9. Seven Falls. Drive up north, there's spring and waterfalls, yeah, just more nature.
 10. Ojai. Kinda a strange town in a strange place. Drive there, and the along the mountains driving there is just amazing as always, and I think there's a lake / reservoir on the way there too.
 
+## Conclusion
+
+So, these are my favorite spots. Some I described in more details than others.
+This is just a silly list, it's determinately not a philosophical dissertation as my other writings,
+but hopefully it lets you aware of some spots you might have never though about!
+
+Enjoy the views. And hope your time as a college student here shall go all well.
+I'm graduating now, and, _Slipping Through My Fingers - ABBA_ really hits different.
+All songs and literature hits different when you relate.
 
 ## Appendix: Food Places for Chinese People
 
-[TODO]
+I'm gonna switch to Chinese for this one.
 
-1. Kaiju Ramen
-2. Sus's Bowl, lunch special
-3. ShangHai Restaurant
-4. Pandas Express
-5. Pangzi Noodle Shop
-6. Nikka Ramen
-7. Choi's Oriental Marketplace
-8. Santa Barbara Craft Ramen
-9. Uniboil
-10. Saigon Noodle House
-11. Phamous Cafe
-12. Los Agaves
+UCSB 不在大城市，所以没有UCLA那种到处都是的中餐厅。但是，也有几家宝藏中餐厅、或者我认为超级符合中国人口味的亚洲餐厅！
+以下是我最喜欢常去的。
+有些你可能已经知道了，恭喜你，可以天天躲避DLG Carillo Portola的折磨；如果你还不知道，还不赶紧去试试！
+这些价格都是$20 - $30，打折时更便宜
 
-
-Slipping Through My Fingers - ABBA.
+1. Kaiju Ramen. Isla Vista. 这个是西式化的中餐厅，但是味道很符合中国人口味。他的 Braised Pork Bowl, Chasu Rice Bowl, 和 Black Pepper Beef 是我的最爱
+2. Su's Bowl 苏大碗. Isla Vista, right next to Kaiju Ramen. 这个就是正宗中餐厅了。鱼香肉丝，红烧肉，西红柿炒番茄，水煮鱼，等。工作日午餐一定要去吃Lunch special！菜+米饭才$10 - $15税前，特别划算！
+3. ShangHai Restaurant 上海面馆. 这个在Downtown Santa Barbara 的北部边缘。也是正宗中餐厅。感觉种类比su's bowl更多一些？老板人超级热情。Su's Bowl和ShangHai算是留学生里最有名的两个中餐厅了
+4. Uniboil 中式火锅店. 我本人不太喜欢吃火锅，但是好像周边人都挺喜欢的，我就不评论了，你自己去吃吃看看适不适合自己
+5. Pandas Express. Ok look, this is freaking fast food, I get it. And I hated this when I first go to the US. What the hell is this? Everything is 10X salty and sweet. 但是——但是，在吃够了Carillo DLG Portola这些我不知道是怎么把最原始的食材烹饪出最难吃无味的效果之后，我现在居然觉得，Pandas Express对比之下是人间美味了。你可以找他要一半米饭一半炒面，然后他最近有广式红烧肉还是什么的，挺正宗挺好吃的. 中午on campus饿了去这里没问题。但是，高糖高盐高油，齁死人，不能天天吃
+6. Pangzi Noodle Shop 胖子面馆 15 分钟车程，between UCSB and Downtown SB. Ok, 这个就小众一些了，不像Su's, Kaiju, ShangHai 那么有名。但是我吃过几次，尤其他的Pho（额，他们也买越南粉，老板是中国人倒是），也挺好吃的。注意，他有些只有一个米饭加一种肉菜（比如General Tsao's Chicken）饭，这些就不太适合留学生的口味，因为只有一个菜，比较干，这些是用于给外国食客的我猜？他的面食很好吃。
+7. Nikka Ramen 从这个以及以下就是亚洲而不是中国餐。这个nikka是日本餐，so，寿司啊，ramen啊，等。ucsb北边10分钟。我最喜欢的不是寿司而是Chashu Pork Belly，还有，他的Poke也很好吃
+8. Santa Barbara Craft Ramen。和Nikka Ramen一个集团。这个在downtown SB. 和Nikka菜品差不多，但是我更喜欢nikka
+9. Choi's Oriental Marketplace。ok，这个绝对是还没被充足挖掘的宝藏。我快毕业了才偶然发现他的存在！开车15分钟goleta。我很喜欢他的原因是，Su's Bowl啊，Kaiju啊，Nikka啊，这些都很好，但是，我个人觉得，都是有点腻，或者烹饪手法不够正宗。而Choi's Oriental作为一个Deli（餐馆+韩国店），他的韩国餐真的很爽口，味而不腻，然后感觉烹饪手法也很地道。我觉得在所有餐饮中，这个最好。这个是宝藏。他的石锅拌饭啊，BBQ Short Rib套餐啊，都是，味道非常香，但是不腻。我很后悔我临近毕业才知道这家餐厅的存在。他是个deli，所以，也卖很多韩国零食饮料生活用品，好丽友什么的，所以吃饭+买点零食很方便。我十分推荐
+10. Saigon Noodle House. Target 那里。越南粉。挺好
+11. Phamous Cafe. Costco 那里。越南粉。挺好
