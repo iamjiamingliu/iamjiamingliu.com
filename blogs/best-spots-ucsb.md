@@ -24,9 +24,9 @@ I broke my list down into walkable (close to campus), bus-able (a bit far from c
 
 1. The connected coastal points around the main campus, from [Goleta Beach Park](https://www.google.com/maps/search/?api=1&query=Goleta%20Beach%20Park%20Goleta%20CA) (definitely walk on [the pier](https://www.google.com/maps/search/?api=1&query=Goleta%20Beach%20Pier%20Goleta%20CA)) to [Campus Point Beach](https://www.google.com/maps/search/?api=1&query=Campus%20Point%20Beach%20UCSB) to [the lagoon trail](https://www.google.com/maps/search/?api=1&query=UCSB%20Campus%20Lagoon%20Trail). Perfect scenery.
 
-    ![Palms along the walkway to the Goleta Beach Park pier](/static/img/blog/best-spots-ucsb/goleta-beach-park.webp)
+    ![Waves rolling under Goleta Pier as orange sunset clouds reflect on the wet sand](/static/img/blog/best-spots-ucsb/goleta-beach-park.webp)
     <br>
-    <small class="photo-credit text-body-tertiary">*Photo by [Nandaro](https://commons.wikimedia.org/wiki/File:Goleta_Beach_%282013%29_01.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Resized for the web.*</small>
+    <small class="photo-credit text-body-tertiary">*Photo by [Damian Gadal](https://commons.wikimedia.org/wiki/File:Goleta_Pier_%2811262053783%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Optimized for the web.*</small>
 
 2. [Isla Vista](https://www.google.com/maps/search/?api=1&query=Isla%20Vista%20CA) with various food spots. OK, Google this one. Their list is way more thorough than mine.
 3. The trail near West Campus Community Center. Coordinates 34°25'03.1"N 119°52'24.7"W. See [this link](https://www.google.com/maps/search/?api=1&query=34%C2%B025%2703.1%22N%20119%C2%B052%2724.7%22W).
@@ -51,15 +51,15 @@ Let's zoom into Downtown SB. My favorite path would be, in this order, from the 
 5. [Paseo Nuevo](https://www.google.com/maps/search/?api=1&query=Paseo%20Nuevo%20Santa%20Barbara%20CA). If I'm driving, I'll first park near the courthouse, then drive to park at Paseo Nuevo. You get 75 minutes free per parking structure, so by jumping around, you get free parking.
 6. Then drive or walk all the way down to [Stearns Wharf](https://www.google.com/maps/search/?api=1&query=Stearns%20Wharf%20Santa%20Barbara%20CA) and the beach around it.
 
-    ![View along the wooden deck of Stearns Wharf, with flags, waterfront buildings, and the harbor](/static/img/blog/best-spots-ucsb/stearns-wharf.webp)
+    ![Looking along the wooden deck of Stearns Wharf under a glowing orange sky](/static/img/blog/best-spots-ucsb/stearns-wharf.webp)
     <br>
-    <small class="photo-credit text-body-tertiary">*Photo by [tkksummers](https://commons.wikimedia.org/wiki/File:Stearns_Wharf_-_Santa_Barbara%2C_California.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Resized for the web.*</small>
+    <small class="photo-credit text-body-tertiary">*Photo by [Damian Gadal](https://commons.wikimedia.org/wiki/File:On_Deck_%282577032674%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Optimized for the web.*</small>
 
 7. If you have a full day, check out the [Santa Barbara Zoo](https://www.google.com/maps/search/?api=1&query=Santa%20Barbara%20Zoo). For me, seeing a bunch of monkeys is very refreshing amid the busyness of school life. Tickets are kinda expensive, though.
 
-    ![The Santa Barbara Zoo train passing through the tree-lined grounds](/static/img/blog/best-spots-ucsb/santa-barbara-zoo.webp)
+    ![Giraffes in a broad outdoor habitat with leafy trees and a visitor viewing area at the Santa Barbara Zoo](/static/img/blog/best-spots-ucsb/santa-barbara-zoo.webp)
     <br>
-    <small class="photo-credit text-body-tertiary">*Photo by [Arnoldus13](https://commons.wikimedia.org/wiki/File:Santa_Barbara_Zoo_Train.JPG) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Resized for the web.*</small>
+    <small class="photo-credit text-body-tertiary">*Photo by [Arnoldus13](https://commons.wikimedia.org/wiki/File:Giraffes_1.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Optimized for the web.*</small>
 
 If you're driving, park near the courthouse first, then at Paseo Nuevo, and then at the pier.
 So many boys' trips of mine happened this way, haha.
@@ -111,9 +111,9 @@ You'll need your own car, a friend's car, or a Zipcar to get to these places. Pu
 
 1. [Solvang](https://www.google.com/maps/search/?api=1&query=Solvang%20CA). A Danish town about a 50-minute drive northwest of UCSB. There's plenty of free public parking. Walk around the Danish-themed streets and try whatever dessert places look good. My favorite place to end the day is [Whiskey 'N Rye Smokehouse](https://www.google.com/maps/search/?api=1&query=Whiskey%20%27N%20Rye%20Smokehouse%20Solvang%20CA). Their portions are huge, and with friends, we usually get the Whiskey 'N Rye Burger + Full Rack Baby Back Ribs to share.
 
-    ![Lit storefronts and streetlights reflecting off a Solvang street on a rainy night](/static/img/blog/best-spots-ucsb/solvang.webp)
+    ![People strolling past illuminated half-timbered shops and strings of holiday lights in Solvang at night](/static/img/blog/best-spots-ucsb/solvang.webp)
     <br>
-    <small class="photo-credit text-body-tertiary">*Photo by [Sgerbic](https://commons.wikimedia.org/wiki/File:Solvang_on_rainy_night.JPG) · public domain · Resized for the web.*</small>
+    <small class="photo-credit text-body-tertiary">*Photo by [Ken Lund](https://www.flickr.com/photos/kenlund/54175738478/) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Optimized for the web.*</small>
 
 2. [Ventura](https://www.google.com/maps/search/?api=1&query=Ventura%20CA) and [Oxnard](https://www.google.com/maps/search/?api=1&query=Oxnard%20CA). Two adjacent towns about a 50-minute drive southeast of UCSB. Various spots around there. They're kind of just two other coastal towns with some bigger shopping complexes and different beaches. Worth checking out occasionally.
 3. [Carpinteria](https://www.google.com/maps/search/?api=1&query=Carpinteria%20CA). Similar vibe to Ventura and Oxnard.
@@ -127,9 +127,9 @@ You'll need your own car, a friend's car, or a Zipcar to get to these places. Pu
 6. [More Mesa](https://www.google.com/maps/search/?api=1&query=More%20Mesa%20Santa%20Barbara%20CA). Another coastal area. Just look this one up on Google Maps. Great for hikes.
 7. [South Coast Railroad Museum](https://www.google.com/maps/search/?api=1&query=South%20Coast%20Railroad%20Museum%20Goleta%20CA) and [Lake Los Carneros Park](https://www.google.com/maps/search/?api=1&query=Lake%20Los%20Carneros%20Park%20Goleta%20CA), where the museum is located. Drive up here for 15 minutes, and it's a nice lake for more walking. And I recently found out that on weekends, the railroad museum opens its miniature tracks and runs a little choo-choo train with a combustion engine that you can ride for just $6! They give you a mystery gift, too. I'm just gonna spoil it. It's another mini-train ticket valid from January onward. So, $3 per ride. Crazy value and silly fun.
 
-    ![Aerial view of Lake Los Carneros and the paths around it](/static/img/blog/best-spots-ucsb/lake-los-carneros.webp)
+    ![Shoreline view across Lake Los Carneros, with reeds in the foreground and trees across the water](/static/img/blog/best-spots-ucsb/lake-los-carneros.webp)
     <br>
-    <small class="photo-credit text-body-tertiary">*Photo by [John Wiley](https://commons.wikimedia.org/wiki/File:Aerial_LakeLosCarneros_StowHouse_GoletaDepot_RailMuseum.jpeg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Resized for the web.*</small>
+    <small class="photo-credit text-body-tertiary">*Photo by [Damian Gadal](https://commons.wikimedia.org/wiki/File:A_place_to_rest_%284577696881%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) · Optimized for the web.*</small>
 
 8. [UCLA](https://www.google.com/maps/search/?api=1&query=University%20of%20California%20Los%20Angeles). OK, this is two hours with light traffic. Go there if you have friends there.
 9. [Seven Falls](https://www.google.com/maps/search/?api=1&query=Seven%20Falls%20Trail%20Santa%20Barbara%20CA). Drive north. There's a spring and there are waterfalls. Yeah, just more nature.
