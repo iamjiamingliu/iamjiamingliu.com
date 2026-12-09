@@ -88,25 +88,21 @@ Enough ranting, let's get back to more lists.
 
 ## Drivable
 
-[TODO]
+The final section is a list of places that's far from UCSB, but still worthy of a day trip.
+You have to have a car, yourself, you friend's, or rent a ZipCar to get to these,
+otherwise public transportation doesn't connect to these places at all or at great inconvenience.
 
-Of course you can drive to downtown SB.
-But, there's so many good spots that's not directly connected by bus,
-but so awesome to go!
-Especially some niche places on top of well known Google map spots.
+1. Solvang. A danish town North West of UCSB, 50 minutes drive. Public parking is free and many; walk around the Danish themed street, try out any dessert places of your like, and for me the best restaurant to end the day with is Whiskey 'N Rye Smokehouse. Their portion is huge, and with friends, we usually get the Whiskey 'N Rye Berger + Full Rack Baby Back Ribs to share.
+2. Ventura and Oxnard. 2 Adjacent towns South East of UCSB, 50 minutes drive. Various spots around there. It's kind of just two other costal towns, with some bigger shopping complexes and different beaches. Worthy to check out occasionally.
+3. Carpinteria. Similar vibe to Ventura and Oxnard.
+4. Lizards Mouth Rock. You HAVE to go here at least once while you are at UCSB. Drive for 35 minutes up North to the mountains, and, as your eyes get blinded by the rays of afternoon sunshine while you drive, look to the side, and you will see a birds eye's view of UCSB, the airport, and the regional as a whole along with the gorgeous ocean. A lot of couples go on dates here, and for me, the only dates I got here was bumping into two Amazon + Tinder engineers on top of the Lizard rock and chatting about tech for an hour. Anyways, SB is known for the ocean views; out of all mountain views, this is the best.
+5. Haskell's Beach. Drive west of Costco and Target for 10 minutes and you are there. On busy nights, a lot of people put campfires there, and my friends did it once too. Definitely bring enough wood and lighter fluid. Next to the Ritz-Carlton. The skyline is super clear, and when the moon is high, you don't even need a flashlight to visit here at night, nonetheless you also have the camp fires.
+6. More Mesa: another coastal area. Just google map this one. Great for hikes.
+7. South Coast Railroad Museum and the Lake Los Carneros Park that the musuem is a part of. Drive up here for 15 minutes, and it's a nice lake for more walking. And I recently just discovered and experienced that, on the weekend, the Railroad Museum opens up the mini railroad tracks and actually drive a mini combustion choo-choo train tour over it, for just $6! And they give you a mystery gift, which, I'm just gonna spoil it: is another mini-train ticket valid for Janurary and later. So, $3 per ride. Crazy value and silly fun.
+8. UCLA. Ok this is 2 hours on low traffic. Go there if you have friends there.
+9. Seven Falls. Drive up north, there's spring and waterfalls, yeah, just more nature.
+10. Ojai. Kinda a strange town in a strange place. Drive there, and the along the mountains driving there is just amazing as always, and I think there's a lake / reservoir on the way there too.
 
-1. Solvang
-2. Ventura and Oxnard
-3. Carpinteria
-4. Lizards Mouth Rock
-5. Haskell's Beach
-6. More Mesa
-7. South Coast Railroad Museum, and more importantly, Lake Los Carneros Park that the musuem is a part of
-8. UCLA
-9. Seven Falls
-10. Ojai, and the view driving there
-
-[TODO: a conclusion or something]
 
 ## Appendix: Food Places for Chinese People
 
