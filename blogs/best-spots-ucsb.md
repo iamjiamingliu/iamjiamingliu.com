@@ -57,9 +57,9 @@ Let's zoom into Downtown SB. My favorite path would be, in this order, from the 
 
 7. If you have a full day, check out the [Santa Barbara Zoo](https://www.google.com/maps/search/?api=1&query=Santa%20Barbara%20Zoo). For me, seeing a bunch of monkeys is very refreshing amid the busyness of school life. Tickets are kinda expensive, though.
 
-    ![Giraffes in a broad outdoor habitat with leafy trees and a visitor viewing area at the Santa Barbara Zoo](/static/img/blog/best-spots-ucsb/santa-barbara-zoo.webp)
+    ![A flock of pink flamingos in dappled sunlight beneath the trees at the Santa Barbara Zoo](/static/img/blog/best-spots-ucsb/santa-barbara-zoo.webp)
     <br>
-    <small class="photo-credit text-body-tertiary">*Photo by [Arnoldus13](https://commons.wikimedia.org/wiki/File:Giraffes_1.jpg) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) · Optimized for the web.*</small>
+    <small class="photo-credit text-body-tertiary">*Photo from [Boundless Bakers](https://www.boundlessbakers.com/blog/santa-barbara-with-toddlers) · Optimized for the web.*</small>
 
 If you're driving, park near the courthouse first, then at Paseo Nuevo, and then at the pier.
 So many boys' trips of mine happened this way, haha.
@@ -70,17 +70,100 @@ So, I eat out a lot.
 Here are my favorite restaurants along the same northwest-to-southeast walking route:
 
 1. [Benchmark Eatery](https://www.google.com/maps/search/?api=1&query=Benchmark%20Eatery%20Santa%20Barbara%20CA): American. The burger is good. I larped to my best friend about how to become the next Microsoft CEO here.
+
+    <div class="dish-gallery">
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/benchmark.webp" alt="Classic double cheeseburger" loading="lazy" decoding="async">
+    <figcaption>Classic double cheeseburger<small class="photo-credit text-body-tertiary">Photo · <a href="https://www.toasttab.com/local/order/benchmark-eatery-1201-state-street/item-classic-double-cheeseburger_b8882a12-b797-43c0-9a27-17fb545abefe">Benchmark’s ordering menu</a></small></figcaption>
+    </figure>
+    </div>
+
 2. [Andersen's Danish Bakery and Restaurant](https://www.google.com/maps/search/?api=1&query=Andersen%27s%20Danish%20Bakery%20and%20Restaurant%20Santa%20Barbara%20CA): It's Danish, duh. I like the VIKING PLATTER and SMOKED SCOTTISH SALMON. This is where my friend and I celebrated making it to the school ICPC (coding competition) team.
+
+    <div class="dish-gallery">
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/viking.webp" alt="Viking Platter" loading="lazy" decoding="async">
+    <figcaption>Viking Platter<small class="photo-credit text-body-tertiary">Photo · <a href="https://andersenssantabarbara.com/blog/viking-platter/">Andersen’s</a></small></figcaption>
+    </figure>
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/salmon.webp" alt="Smoked Scottish salmon" loading="lazy" decoding="async">
+    <figcaption>Smoked Scottish salmon<small class="photo-credit text-body-tertiary">Photo · <a href="https://andersenssantabarbara.com/gallery/">Andersen’s</a></small></figcaption>
+    </figure>
+    </div>
+
 3. [California Pasta & Sandwiches](https://www.google.com/maps/search/?api=1&query=California%20Pasta%20Santa%20Barbara%20CA): Pasta, duh. I LOVE the Spicy Santa Barbara pasta. Always get that there.
+
+    <div class="dish-gallery">
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/pastadish.webp" alt="Santa Barbara Spicy Shrimp Pasta" loading="lazy" decoding="async">
+    <figcaption>Santa Barbara Spicy Shrimp Pasta<small class="photo-credit text-body-tertiary">Photo · <a href="https://californiapastasb.com/menu">California Pasta’s menu</a></small></figcaption>
+    </figure>
+    </div>
+
 4. [McConnell's Fine Ice Creams](https://www.google.com/maps/search/?api=1&query=McConnell%27s%20Fine%20Ice%20Creams%20728%20State%20Street%20Santa%20Barbara%20CA). Just like the name says, it's so fine. Apparently it's famous outside of Santa Barbara? I always need a big bowl of cookies and cream, caramel, strawberry, and whatever is on the menu (it changes). I share it with a friend because it's cheaper than buying two smaller individual cups, LOL.
+
+    <div class="dish-gallery">
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/cookies.webp" alt="Sea Salt Cream &amp; Cookies" loading="lazy" decoding="async">
+    <figcaption>Sea Salt Cream &amp; Cookies<small class="photo-credit text-body-tertiary">Photo · <a href="https://davidsicecreamreviews.blogspot.com/2016/05/mcconnells-sea-salt-cream-cookies-sea.html">David’s Ice Cream Reviews</a></small></figcaption>
+    </figure>
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/caramel.webp" alt="Salted Caramel Chip" loading="lazy" decoding="async">
+    <figcaption>Salted Caramel Chip<small class="photo-credit text-body-tertiary">Photo · <a href="https://mcconnells.com/products/salted-caramel-chip">McConnell’s</a></small></figcaption>
+    </figure>
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/strawberry.webp" alt="Strawberries &amp; Shortbread Cookies" loading="lazy" decoding="async">
+    <figcaption>Strawberries &amp; Shortbread Cookies<small class="photo-credit text-body-tertiary">Photo · <a href="https://mcconnells.com/products/strawberries-shortbread-cookies">McConnell’s</a></small></figcaption>
+    </figure>
+    </div>
+
 5. [Blenders](https://www.google.com/maps/search/?api=1&query=Blenders%20In%20The%20Grass%20720%20State%20Street%20Santa%20Barbara%20CA).
 6. By the way, be sure to walk a lot after eating. That's what ChatGPT told me to do to avoid becoming fat, and it genuinely has been working. It also really helps you avoid stomach bloating after eating.
 7. There was a place called Tondi's Gelato, now [Sweetaly Gelato](https://www.google.com/maps/search/?api=1&query=Sweetaly%20Gelato%20401%20Paseo%20Nuevo%20Santa%20Barbara%20CA), that was goated. Well, you know, my crush loved it... Ahem. Yeah, I never had a chance to make it far enough and take her here, bruh. But it's a good spot.
 8. [Apna Indian Kitchen](https://www.google.com/maps/search/?api=1&query=Apna%20Indian%20Kitchen%20Santa%20Barbara%20CA). Get the mango lassi, Gobi Manchurian (roasted cauliflower), and butter chicken. Oh, BTW, one time I came here with two friends, and they both spilled mango lassi on their pants two minutes apart. That was funny. Another time, I got the extra-spicy curry and almost passed out. The waitress gave me some free yogurt so I wouldn't die from the spice and sue the restaurant.
+
+    <div class="dish-gallery">
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/lassi.webp" alt="Mango lassi" loading="lazy" decoding="async">
+    <figcaption>Mango lassi<small class="photo-credit text-body-tertiary">Photo · <a href="https://apnasb.com/menu">Apna’s menu</a></small></figcaption>
+    </figure>
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/gobi.webp" alt="Gobi Manchurian" loading="lazy" decoding="async">
+    <figcaption>Gobi Manchurian<small class="photo-credit text-body-tertiary">Reference photo · <a href="https://commons.wikimedia.org/wiki/File:Gobi_Manchurian.jpg">Harsha K R</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> · Resized</small></figcaption>
+    </figure>
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/butter.webp" alt="Butter chicken" loading="lazy" decoding="async">
+    <figcaption>Butter chicken<small class="photo-credit text-body-tertiary">Photo · <a href="https://apnasb.com/menu">Apna’s menu</a></small></figcaption>
+    </figure>
+    </div>
+
 9. [Joe's Cafe](https://www.google.com/maps/search/?api=1&query=Joe%27s%20Cafe%20Santa%20Barbara%20CA): American. BBQ Baby Back Ribs is my favorite. Get the full slab and share it with a homie. It's cheaper because you're ordering a bigger portion to share and splitting the bill.
+
+    <div class="dish-gallery">
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/ribsref.webp" alt="BBQ baby back ribs" loading="lazy" decoding="async">
+    <figcaption>BBQ baby back ribs<small class="photo-credit text-body-tertiary">Reference photo · <a href="https://commons.wikimedia.org/wiki/File:Baby_Back_Ribs1.jpg">Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</small></figcaption>
+    </figure>
+    </div>
+
 10. There's another [McConnell's ice cream](https://www.google.com/maps/search/?api=1&query=McConnell%27s%20Fine%20Ice%20Creams%20120%20State%20Street%20Santa%20Barbara%20CA) near the pier. Same stuff, same price, same awesomeness.
 11. [Jeannine's Restaurant & Bakery](https://www.google.com/maps/search/?api=1&query=Jeannine%27s%20Restaurant%20and%20Bakery%201%20State%20Street%20Santa%20Barbara%20CA). I went once. It was beautiful. Felt like a place straight outta the Barbie movie.
 12. [Convivo](https://www.google.com/maps/search/?api=1&query=Convivo%20Restaurant%20Santa%20Barbara%20Inn%20Santa%20Barbara%20CA): Italian. Holy, the first time I ate there, I was like, this is heaven for just $30. I got the octopus. My friends got the baby ribs and half chicken. All were great. And I remember my friend was geeking over a pretty Indian girl who was traveling and eating there (Convivo is at a hotel). And of course, like most coward chuds, he ended up doing nothing.
+
+    <div class="dish-gallery">
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/octopus.webp" alt="Octopus with pork belly and a poached egg" loading="lazy" decoding="async">
+    <figcaption>Octopus with pork belly and a poached egg<small class="photo-credit text-body-tertiary">Photo · <a href="https://www.independent.com/2018/01/18/octopus-pork-belly-poached-egg-convivo/">Santa Barbara Independent</a></small></figcaption>
+    </figure>
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/convivoribs.webp" alt="Baby back ribs" loading="lazy" decoding="async">
+    <figcaption>Baby back ribs<small class="photo-credit text-body-tertiary">Reference photo · <a href="https://commons.wikimedia.org/wiki/File:Baby_back_ribs_with_fries.jpg">The Pancake of Heaven!</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</small></figcaption>
+    </figure>
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/half.webp" alt="Roast half chicken" loading="lazy" decoding="async">
+    <figcaption>Roast half chicken<small class="photo-credit text-body-tertiary">Reference photo · <a href="https://commons.wikimedia.org/wiki/File:Halbes_H%C3%A4hnchen_Klo%C3%9F.jpg">Benreis</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</small></figcaption>
+    </figure>
+    </div>
 
 Oh my, that's a big list. I may have eaten out too much.
 And this is just downtown SB. I have a few more lists for places outside downtown.
@@ -111,9 +194,20 @@ You'll need your own car, a friend's car, or a Zipcar to get to these places. Pu
 
 1. [Solvang](https://www.google.com/maps/search/?api=1&query=Solvang%20CA). A Danish town about a 50-minute drive northwest of UCSB. There's plenty of free public parking. Walk around the Danish-themed streets and try whatever dessert places look good. My favorite place to end the day is [Whiskey 'N Rye Smokehouse](https://www.google.com/maps/search/?api=1&query=Whiskey%20%27N%20Rye%20Smokehouse%20Solvang%20CA). Their portions are huge, and with friends, we usually get the Whiskey 'N Rye Burger + Full Rack Baby Back Ribs to share.
 
-    ![People strolling past illuminated half-timbered shops and strings of holiday lights in Solvang at night](/static/img/blog/best-spots-ucsb/solvang.webp)
+    <div class="dish-gallery">
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/whiskeyburger.webp" alt="Whiskey ’N Rye burger" loading="lazy" decoding="async">
+    <figcaption>Whiskey ’N Rye burger<small class="photo-credit text-body-tertiary">Photo · <a href="https://www.visitsyv.com/member/whiskey-n-rye-bbq/">Visit the Santa Ynez Valley</a></small></figcaption>
+    </figure>
+    <figure>
+    <img src="/static/img/blog/best-spots-ucsb/food/whiskeyribs.webp" alt="Baby back ribs" loading="lazy" decoding="async">
+    <figcaption>Baby back ribs<small class="photo-credit text-body-tertiary">Photo · <a href="https://www.whiskeynrye.com/menu">Whiskey ’N Rye’s menu</a></small></figcaption>
+    </figure>
+    </div>
+
+    ![The Danish-style facade of Ingeborg’s in Solvang at night, with dark timber beams, a steep gable, and a row of brick arches](/static/img/blog/best-spots-ucsb/solvang.webp)
     <br>
-    <small class="photo-credit text-body-tertiary">*Photo by [Ken Lund](https://www.flickr.com/photos/kenlund/54175738478/) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Optimized for the web.*</small>
+    <small class="photo-credit text-body-tertiary">*Photo by [Ken Lund](https://www.flickr.com/photos/kenlund/54174577147/) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) · Optimized for the web.*</small>
 
 2. [Ventura](https://www.google.com/maps/search/?api=1&query=Ventura%20CA) and [Oxnard](https://www.google.com/maps/search/?api=1&query=Oxnard%20CA). Two adjacent towns about a 50-minute drive southeast of UCSB. Various spots around there. They're kind of just two other coastal towns with some bigger shopping complexes and different beaches. Worth checking out occasionally.
 3. [Carpinteria](https://www.google.com/maps/search/?api=1&query=Carpinteria%20CA). Similar vibe to Ventura and Oxnard.
@@ -160,14 +254,17 @@ UCSB 不在大城市，所以没有 UCLA 那种到处都是的中餐厅。但是
 
 1. [Kaiju Ramen](https://www.google.com/maps/search/?api=1&query=Kaiju%20Ramen%20Isla%20Vista%20CA). Isla Vista. 这个是西式化的中餐厅，但是味道很符合中国人口味。他家的 Braised Pork Bowl、Chashu Rice Bowl 和 Black Pepper Beef 是我的最爱。
 2. [Su's Bowl 苏大碗](https://www.google.com/maps/search/?api=1&query=Su%27s%20Bowl%20Isla%20Vista%20CA). Isla Vista, right next to Kaiju Ramen. 这个就是正宗中餐厅了。鱼香肉丝，红烧肉，西红柿炒鸡蛋，水煮鱼等。工作日午餐一定要去吃 lunch special！菜加米饭，税前才 $10–$15，特别划算！
+
 3. [Shanghai Restaurant 上海面馆](https://www.google.com/maps/search/?api=1&query=Shanghai%20Restaurant%20Santa%20Barbara%20CA). 这家在圣巴巴拉市中心的北边。也是正宗中餐厅。感觉种类比 Su's Bowl 更多一些？老板人超级热情。Su's Bowl 和 Shanghai 算是留学生里最有名的两家中餐厅了。
 4. [Uniboil 中式火锅店](https://www.google.com/maps/search/?api=1&query=Uniboil%20Goleta%20CA). 我本人不太喜欢吃火锅，但身边的人好像都挺喜欢。我就不评论了，你自己去试试合不合口味。
 5. [Panda Express](https://www.google.com/maps/search/?api=1&query=Panda%20Express%20UCSB%20University%20Center%20Santa%20Barbara%20CA). OK, look, I get it. This is freaking fast food. And I hated this when I first got to the US. What the hell is this? Everything is ten times as salty and sweet. 但是——但是，在吃够了Carrillo、DLG 和 Portola 这些食堂做的饭之后（我真不知道他们是怎么把食材做得那么难吃又没味道的），我现在居然觉得，Panda Express 对比之下是人间美味了。你可以找他要一半米饭一半炒面，然后他最近有广式红烧肉还是什么的，挺正宗，挺好吃的。中午在学校饿了，去这里没问题。但是，高糖高盐高油，齁死人，不能天天吃。
 6. [Pangzi Noodle Shop 胖子面馆](https://www.google.com/maps/search/?api=1&query=Pangzi%20Noodle%20Shop%20Santa%20Barbara%20CA)。在 UCSB 和圣巴巴拉市中心之间，开车 15 分钟。OK，这家就小众一些了，不像 Su's Bowl、Kaiju 和 Shanghai 那么有名。但是我吃过几次，尤其喜欢他家的 pho（呃，他们也卖越南粉，老板倒是中国人）。注意，他家有些饭只有米饭加一种肉菜（比如 General Tso's Chicken），这些可能不太合留学生的口味，因为只有一个菜，吃起来比较干。我猜是做给外国食客的？他家的面食很好吃。
+
 7. [Nikka Ramen](https://www.google.com/maps/search/?api=1&query=Nikka%20Ramen%20Goleta%20CA)。从这家开始，下面介绍的是其他亚洲餐厅。Nikka 是日本餐厅，有寿司啊、拉面啊什么的。从 UCSB 往北开车 10 分钟就到了。我最喜欢的不是寿司，而是 Chashu Pork Belly。他家的 poke 也很好吃。
 8. [Santa Barbara Craft Ramen](https://www.google.com/maps/search/?api=1&query=Santa%20Barbara%20Craft%20Ramen%20Santa%20Barbara%20CA)。和 Nikka Ramen 同属一个集团。这家在 downtown SB，菜品和 Nikka 差不多，但是我更喜欢 Nikka。
 9. [Choi's Oriental Marketplace](https://www.google.com/maps/search/?api=1&query=Choi%27s%20Oriental%20Marketplace%20Goleta%20CA)。OK，这家绝对是还没被充分发掘的宝藏。我快毕业了才偶然发现这家店！在 Goleta，开车 15 分钟。Su's Bowl 啊，Kaiju 啊，Nikka 啊，这些都很好，但是我个人觉得都有点腻，或者烹饪手法不够正宗。Choi's Oriental 是一家 deli（餐馆加韩国杂货店）。他家的韩国菜真的很爽口，香而不腻，做法也挺地道。我觉得这几家里，这家最好。这个是宝藏。他家的石锅拌饭啊，BBQ Short Rib 套餐啊，都很香，但是不腻。我很后悔临近毕业才知道这家店。店里也卖不少韩国零食、饮料和生活用品，好丽友什么的。吃完饭顺手买点零食，很方便。我十分推荐。
 10. [Saigon Noodle House](https://www.google.com/maps/search/?api=1&query=Saigon%20Noodle%20House%20Goleta%20CA). Target 那里。越南粉。挺好。
+
 11. [Phamous Cafe](https://www.google.com/maps/search/?api=1&query=Phamous%20Cafe%20Goleta%20CA). Costco 那里。越南粉。挺好。
 
 祝你品尝愉快！
